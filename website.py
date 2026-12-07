@@ -1,4 +1,4 @@
-"""Static site generator for lostella.github.io.
+"""Static site generator.
 
 Reads Markdown with TOML front matter from ``content/``, renders it into
 ``public/``. ``build`` and ``serve`` are exposed as console scripts, so the
@@ -25,7 +25,7 @@ import mistune
 from latex2mathml.converter import convert as latex_to_mathml
 
 SITE_TITLE = "Lorenzo Stella"
-BASE_URL = "https://lostella.github.io"
+BASE_URL = "https://lostella.com"
 LANG = "en-us"
 LOCALE = "en_us"
 DATE_FORMAT = "%d %b, %Y"
